@@ -1,0 +1,1 @@
+Készítette: Kovács Patrik
